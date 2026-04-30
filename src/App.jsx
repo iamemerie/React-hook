@@ -25,16 +25,16 @@ class App extends React.Component {
         <button onClick={handleclick}>Toggle</button>
         {shows && (
           <div>
-            <h1>{this.state.person.fullName}</h1>
-            <p>{this.state.person.bio}</p>
-            <p>{this.state.person.profession}</p>
-            <img src={this.state.person.imgSrc} alt="Profile" />
+            <h1>{this.state.person.fullName}</h1> {/*conditionally rendering the profile information based on the value of shows. If shows is true, the profile information will be displayed; otherwise, it will be hidden.*/}
+            <p>{this.state.person.bio}</p> {/*displaying the bio of the person*/}
+            <p>{this.state.person.profession}</p> {/*displaying the profession of the person*/}
+            <img src={this.state.person.imgSrc} alt="Profile" /> {/*displaying the profile image of the person*/}
           </div>
         )}
       </div>
     )
   }
 }
-}
+
 
 export default App
